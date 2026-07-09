@@ -6,7 +6,6 @@ export interface IPila<T> extends Iterable<T> {
   tamaño(): number;
   limpiar(): void;
 }
-
 export class Pila<T> implements IPila<T> {
   private elementos: T[] = [];
 
